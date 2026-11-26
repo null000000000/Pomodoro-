@@ -1,0 +1,6 @@
+{
+  "name": "نَسِيم — حديقة الأصوات والاسترخاء",
+  "description": "لعبة مريحة للأعصاب بمؤثرات صوتية طبيعية وموسيقى تفاعلية هادئة تساعد على الاسترخاء والشعور بالبهجة بعيداً عن التشتت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
